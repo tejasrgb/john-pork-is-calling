@@ -1,0 +1,27 @@
+body{
+  padding: 25px;
+  background-color: #01f7ff;
+  font-family:  "Rubik Storm", system-ui;
+}
+.title {
+	color: #000000;
+}
+img{
+width: 410px
+}
+img:hover{
+box-shadow: 0 0 800px blue;
+}
+.rubik-storm-regular {
+  font-family: "Rubik Storm", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+
+}
+.egg{
+animation:spin 2s reverse infinite;
+}
